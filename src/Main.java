@@ -45,5 +45,6 @@ public class Main {
         System.out.println("o1.equals(o4): " + o1.equals(o4)); // false (порядок товаров)
         System.out.println("o1.equals(o5): " + o1.equals(o5)); // false (состав корзины)
         System.out.println("o1.equals(null): " + o1.equals(null)); // false
+
     }
 }

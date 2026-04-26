@@ -36,7 +36,6 @@ public class Product {
                 ", цена=" + price +
                 ", категория=" + category + "]";
     }
-
     @Override
     public boolean equals(Object obj) {
         if (this == obj) return true;
