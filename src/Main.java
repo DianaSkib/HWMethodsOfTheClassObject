@@ -19,6 +19,7 @@ public class Main {
         System.out.println("p1.equals(p2): " + p1.equals(p2)); // false
         System.out.println("p1.equals(p3): " + p1.equals(p3)); // true
         System.out.println("p2.equals(p4): " + p2.equals(p4)); // false
+        System.out.println("p1.equals(null): " + p1.equals(null)); // false
 
         System.out.println("ТЕСТИРОВАНИЕ ЗАКАЗОВ");
         Product[] basket1 = {p1, p2};
@@ -38,10 +39,11 @@ public class Main {
         System.out.println(o4);
         System.out.println(o5);
 
-        System.out.println("\nСравнение заказов:");
+        System.out.println("Сравнение заказов:");
         System.out.println("o1.equals(o2): " + o1.equals(o2)); // true
         System.out.println("o1.equals(o3): " + o1.equals(o3)); // false (другой покупатель)
         System.out.println("o1.equals(o4): " + o1.equals(o4)); // false (порядок товаров)
         System.out.println("o1.equals(o5): " + o1.equals(o5)); // false (состав корзины)
+        System.out.println("o1.equals(null): " + o1.equals(null)); // false
     }
 }

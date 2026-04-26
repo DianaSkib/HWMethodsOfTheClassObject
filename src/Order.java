@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.Objects;
 
-public class Order {
+class Order {
     private String customer;
     private Product[] basket;
 
@@ -46,5 +46,12 @@ public class Order {
         }
 
         return true;
+    }
+
+    @Override
+    public int hashCode() {
+        int result = Objects.hash(customer);
+        result = 31 * result + Arrays.hashCode(basket);
+        return result;
     }
 }
