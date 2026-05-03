@@ -12,7 +12,6 @@ public class Product {
         this.price = price;
         this.category = category;
     }
-
     public int getId() {
         return id;
     }

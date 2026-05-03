@@ -9,7 +9,6 @@ class Order {
         this.customer = customer;
         this.basket = basket;
     }
-
     public String getCustomer() {
         return customer;
     }
